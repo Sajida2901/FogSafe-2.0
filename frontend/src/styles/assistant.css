@@ -1,0 +1,264 @@
+/* Fogi voice companion robot styles */
+
+.fogi-dock {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 1200;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.fogi-launcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--navy-900);
+  color: #ffffff;
+  border: 1.5px solid var(--cyan-400);
+  border-radius: 999px;
+  padding: 6px 18px 6px 6px;
+  box-shadow: var(--shadow-float);
+  font-weight: 600;
+  font-size: 0.92rem;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.fogi-launcher:hover {
+  transform: translateY(-2px);
+  background: var(--navy-800);
+}
+
+.fogi-launcher.listening {
+  border-color: #2dd4bf;
+  box-shadow: 0 0 0 6px rgba(45, 212, 191, 0.25), var(--shadow-float);
+}
+
+.fogi-avatar-ring {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--navy-800);
+  flex-shrink: 0;
+  position: relative;
+}
+
+.fogi-avatar-ring img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fogi-panel {
+  width: 356px;
+  max-width: calc(100vw - 32px);
+  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-float);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.fogi-panel-head {
+  background: var(--navy-900);
+  color: #ffffff;
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.fogi-head-id {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fogi-head-name {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.fogi-head-state {
+  font-size: 0.8rem;
+  color: var(--cyan-300);
+}
+
+.fogi-icon-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fogi-icon-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.fogi-body {
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 290px;
+  overflow-y: auto;
+  background: var(--surface-canvas);
+}
+
+.fogi-msg {
+  padding: 10px 13px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  line-height: 1.48;
+  max-width: 92%;
+}
+
+.fogi-msg.assistant {
+  background: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-900);
+  align-self: flex-start;
+}
+
+.fogi-msg.user {
+  background: var(--navy-800);
+  color: #ffffff;
+  align-self: flex-end;
+}
+
+.fogi-quick-cmds {
+  padding: 10px 14px 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  background: var(--surface-white);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.fogi-cmd-btn {
+  background: var(--surface-canvas);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 5px 9px;
+  font-size: 0.78rem;
+  color: var(--ink-700);
+  font-weight: 500;
+}
+
+.fogi-cmd-btn:hover {
+  border-color: var(--cyan-500);
+  color: var(--ink-900);
+}
+
+.fogi-input-row {
+  padding: 10px 14px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface-white);
+}
+
+.fogi-text-input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+  font-size: 0.9rem;
+  color: var(--ink-900);
+}
+
+.fogi-voice-bar {
+  padding: 8px 14px;
+  background: #e0f2fe;
+  color: #0c4a6e;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* First-time non-blocking Fogi welcome card */
+.welcome-popup {
+  position: fixed;
+  right: 22px;
+  bottom: 92px;
+  z-index: 1190;
+  width: 344px;
+  max-width: calc(100vw - 32px);
+  background: var(--navy-900);
+  color: #ffffff;
+  border: 1.5px solid rgba(34, 211, 238, 0.55);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-float);
+}
+
+.welcome-popup-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.welcome-popup-text {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #e2e8f0;
+  margin-bottom: 16px;
+}
+
+.welcome-popup-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Animated inline Fogi SVG companion */
+.fogi-svg-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  animation: fogi-float 4s ease-in-out infinite;
+}
+
+.fogi-svg-wrap.speaking .fogi-mouth {
+  animation: fogi-talk 0.4s ease-in-out infinite alternate;
+}
+
+@keyframes fogi-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes fogi-talk {
+  from { transform: scaleY(0.5); }
+  to { transform: scaleY(1.3); }
+}
+
+.fogi-tip-toast {
+  max-width: 300px;
+  background: var(--navy-800);
+  color: #f1f5f9;
+  border: 1px solid rgba(34, 211, 238, 0.35);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  font-size: 0.84rem;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
