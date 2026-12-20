@@ -68,3 +68,12 @@ class Config:
         "score_high_min": 55,
         "score_moderate_min": 25,
     }
+
+    # Local S3-compatible storage using Moto (no AWS account required)
+    S3_ENDPOINT_URL = os.getenv(
+        "S3_ENDPOINT_URL", "http://127.0.0.1:5001"
+    )
+    S3_BUCKET = os.getenv("S3_BUCKET", "fogsafe-reports")
+    S3_REGION = os.getenv("S3_REGION", "ap-south-1")
+    S3_ACCESS_KEY = os.getenv("S3_ACCESS_KEY", "testing")
+    S3_SECRET_KEY = os.getenv("S3_SECRET_KEY", "testing")

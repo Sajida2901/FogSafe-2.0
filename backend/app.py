@@ -9,6 +9,7 @@ from routes.weather_api import weather_bp
 from routes.risk_api import risk_bp
 from routes.user_api import user_bp
 from routes.assistant_api import assistant_bp
+from routes.storage_api import storage_bp
 from utils.helpers import utc_now_iso
 
 
@@ -32,6 +33,7 @@ def create_app():
     app.register_blueprint(risk_bp)
     app.register_blueprint(user_bp)
     app.register_blueprint(assistant_bp)
+    app.register_blueprint(storage_bp)
 
     @app.route("/api/health", methods=["GET"])
     def health_check():
