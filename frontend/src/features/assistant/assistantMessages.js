@@ -1,0 +1,32 @@
+export const ASSISTANT_MESSAGES = {
+  en: {
+    help: 'I am Fogi, your rule-based FogSafe assistant. Ask me to plan your journey, explain the route, read your alert, change language, or open vehicle mode.',
+    plan: 'Opening Route Planner. Enter your starting location and destination, then select Find Route.',
+    explain: 'I inspect visibility, humidity, dew point spread, and weather codes at sampled points along your route. Remember local fog can form between checkpoints.',
+    read_alert: 'Reading your route assessment aloud. Always check official weather and road advisories.',
+    language: 'Use the language selector in the top bar anytime to switch between English, Telugu, and Hindi.',
+    vehicle: 'Opening Vehicle Display Mode with larger text and simplified buttons for cars, buses, and trucks.',
+    stop: 'Stopped speaking. Let me know when you need help.',
+    fallback: 'I am a rule-based assistant. Try saying: Help me, Plan my journey, Explain the route, Read my alert, Change language, Open vehicle mode, or Stop speaking.',
+  },
+  te: {
+    help: 'నేను ఫోగీ, మీ FogSafe సహాయకుడిని. ప్రయాణం ప్లాన్, మార్గం వివరించు, హెచ్చరిక చదువు, భాష మార్చు లేదా వాహన మోడ్ అని చెప్పండి.',
+    plan: 'రూట్ ప్లానర్ తెరుస్తున్నాను. మీ ప్రారంభ స్థలం మరియు గమ్యం నమోదు చేయండి.',
+    explain: 'నేను చెక్‌పాయింట్ల వద్ద దృశ్యమానత, తేమ, డ్యూ పాయింట్ మరియు వాతావరణ కోడ్‌లను పరిశీలిస్తాను.',
+    read_alert: 'మీ మార్గ అంచనాను చదువుతున్నాను.',
+    language: 'పైనున్న భాషా ఎంపికతో ఇంగ్లీష్, తెలుగు లేదా హిందీ ఎప్పుడైనా మార్చుకోవచ్చు.',
+    vehicle: 'వాహన డిస్‌ప్లే మోడ్ తెరుస్తున్నాను.',
+    stop: 'మాట్లాడటం ఆపాను.',
+    fallback: 'సహాయం, ప్రయాణం ప్లాన్, మార్గం వివరించు, హెచ్చరిక చదువు, భాష మార్చు లేదా వాహన మోడ్ అని ప్రయత్నించండి.',
+  },
+  hi: {
+    help: 'मैं फोगी हूं, आपका FogSafe सहायक। आप यात्रा प्लान करो, मार्ग समझाओ, अलर्ट पढ़ो, भाषा बदलो या वाहन मोड खोलो कह सकते हैं।',
+    plan: 'रूट प्लानर खोल रहा हूं। अपना शुरुआती स्थान और गंतव्य दर्ज करें।',
+    explain: 'मैं नमूना चेकपॉइंट पर दृश्यता, नमी, ड्यू पॉइंट और मौसम कोड जांचता हूं।',
+    read_alert: 'आपका मार्ग मूल्यांकन पढ़कर सुना रहा हूं।',
+    language: 'ऊपर दिए गए भाषा चयनकर्ता से कभी भी अंग्रेजी, तेलुगु या हिंदी चुनें।',
+    vehicle: 'वाहन डिस्प्ले मोड खोल रहा हूं।',
+    stop: 'बोलना बंद कर दिया गया है।',
+    fallback: 'कृपया आजमाएं: मेरी मदद करो, यात्रा प्लान करो, मार्ग समझाओ, अलर्ट पढ़ो, भाषा बदलो या वाहन मोड खोलो।',
+  },
+};
