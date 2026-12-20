@@ -1,0 +1,119 @@
+/* Responsive breakpoints for desktop, tablet, and mobile */
+
+@media (max-width: 1060px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .planner-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .vehicle-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bento-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .step-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .nav-links,
+  .nav-desktop-only {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .mobile-drawer {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .grid-3,
+  .vehicle-selector-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .route-summary-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .route-metric-cell:nth-child(2) {
+    border-right: none;
+  }
+
+  .route-metric-cell:nth-child(1),
+  .route-metric-cell:nth-child(2) {
+    border-bottom: 1px solid var(--border-subtle);
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --nav-height: 62px;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero {
+    padding: 50px 0 60px;
+  }
+
+  .section {
+    padding: 52px 0;
+  }
+
+  .grid-2,
+  .grid-4,
+  .step-row,
+  .vehicle-metric-row {
+    grid-template-columns: 1fr;
+  }
+
+  .risk-alert-head {
+    flex-direction: column;
+  }
+
+  .risk-score-box {
+    text-align: left;
+  }
+
+  .leaflet-map-box {
+    height: 360px;
+  }
+
+  .fogi-dock {
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .welcome-popup {
+    right: 12px;
+    bottom: 78px;
+  }
+
+  .fogi-launcher-label {
+    display: none;
+  }
+
+  .fogi-launcher {
+    padding: 5px;
+  }
+}
